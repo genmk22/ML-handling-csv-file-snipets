@@ -1,7 +1,6 @@
 """
 08. squeeze (legacy syntax)
-Modern Pandas no longer accepts squeeze=True in read_csv.
-Select the column after loading to obtain a Series instead.
+Modern Pandas removed squeeze from read_csv. Select a single column instead.
 """
 import pandas as pd
 
