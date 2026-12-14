@@ -1,7 +1,4 @@
-"""
-15. The converters parameter
-Apply a conversion function to values while reading a particular column.
-"""
+"""15. Apply a custom converter to values in a selected column."""
 import pandas as pd
 
 def clean_team(value):
