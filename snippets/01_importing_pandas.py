@@ -1,5 +1,2 @@
-"""
-01. Importing Pandas
-Purpose: import the Pandas library and use its conventional alias.
-"""
+"""01. Importing Pandas: use the conventional pd alias."""
 import pandas as pd
