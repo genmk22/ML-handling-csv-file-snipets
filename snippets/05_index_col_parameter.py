@@ -1,6 +1,6 @@
 """
 05. The index_col parameter
-Choose a CSV column to use as the DataFrame row index.
+Use an existing column as the row index.
 """
 import pandas as pd
 
