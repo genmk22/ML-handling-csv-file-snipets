@@ -1,6 +1,6 @@
 """
 06. The header parameter
-header=1 uses the second row (zero-based position 1) as column labels.
+header=1 uses the second row as column labels (zero-based index).
 """
 import pandas as pd
 
