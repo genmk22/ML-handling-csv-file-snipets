@@ -1,7 +1,4 @@
-"""
-03. Opening a CSV file from a URL
-Fetch CSV text, wrap it as a file-like object, and parse it.
-"""
+"""03. Download CSV text from a URL and parse it with Pandas."""
 import requests
 import pandas as pd
 from io import StringIO
