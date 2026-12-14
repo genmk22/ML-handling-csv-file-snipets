@@ -1,6 +1,6 @@
 """
 10. The encoding parameter
-Specify the character encoding used by the input file.
+Specify the text encoding used by the CSV file.
 """
 import pandas as pd
 
