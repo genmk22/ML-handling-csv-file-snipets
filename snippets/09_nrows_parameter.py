@@ -1,6 +1,6 @@
 """
 09. The nrows parameter
-Read at most the first 100 data rows.
+Read only the first 100 rows for a quick preview.
 """
 import pandas as pd
 
