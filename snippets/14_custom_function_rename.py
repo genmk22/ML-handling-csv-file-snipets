@@ -1,7 +1,4 @@
-"""
-14. Custom function with rename
-Use a function to transform values in a selected column.
-"""
+"""14. Apply a custom function to transform one team name."""
 import pandas as pd
 
 df = pd.read_csv("IPL Matches 2008-2020.csv")
