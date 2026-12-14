@@ -1,8 +1,4 @@
-"""
-16. The na_values parameter
-Treat specified strings as missing values (NaN).
-The dict form limits the missing-value marker to a particular column.
-"""
+"""16. Treat selected text markers as missing; dict form is column-specific."""
 import pandas as pd
 
 df = pd.read_csv("employees.csv", na_values={"gender": ["unknown", "n/a"]})
