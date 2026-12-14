@@ -1,7 +1,4 @@
-"""
-02. Opening a local CSV file
-Load a local CSV into a Pandas DataFrame.
-"""
+"""02. Load a local CSV file into a DataFrame."""
 import pandas as pd
 
 df = pd.read_csv("aug_train.csv")
